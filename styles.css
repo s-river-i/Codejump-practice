@@ -1,0 +1,147 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column; 
+    min-height: 100dvh;
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
+header{
+    display: flex;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    height: 80px;
+    padding: 0 40px;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10;
+}
+.title-logo{
+    width: 180px;
+    height: 21px;
+    flex-shrink: 0;
+}
+.menu-btn{
+    display: flex;
+    padding: 10px 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.menu-btn span{
+    width: 30px;
+    height: 2px;
+    background-color: black;
+}
+.top-funiture-list{
+    display: grid;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 34px;
+    grid-template-columns: repeat(4, 1fr);
+}
+.funiture-item{
+    width: 100%;
+    flex-shrink: 0;
+    height: auto;
+}
+.funiture-item img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.funiture-item p{
+    font-size: 12px;
+    font-style: normal;
+}
+.see-more-btn{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+
+}
+.see-more-btn a{
+    font-family: "Hiragino Kaku Gothic ProN";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #333333;
+    text-decoration: none;
+}
+.see-more-btn a:hover{
+    text-decoration: underline;
+    opacity: 0.8;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    padding: 0 40px;
+}
+.SNS-btn{
+    display: flex;
+    gap: 30px;
+}
+.SNS-btn a{
+    font-family: "Hiragino Kaku Gothic ProN";
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    color: #333333;
+    text-decoration: none;
+}
+.SNS-btn a:hover{
+    text-decoration: underline;
+    opacity: 0.8;
+}
+.c p{
+    color: var(--333333-font, #333);
+    font-family: "Hiragino Kaku Gothic ProN";
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+@media (max-width: 1000px){
+    .top-funiture-list{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 19px;
+        padding: 0 40px;
+        margin: 0 auto;
+    }
+    .see-more-btn{
+        margin-bottom: 100px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    .SNS-btn{
+        gap: 30px;
+    }
+}
+
